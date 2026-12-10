@@ -1,0 +1,345 @@
+{
+ "generated": "Dec 12 2026 03:47 AM PT",
+ "generated_epoch": 1797076057,
+ "kind": "LIVE PAPER (not real money)",
+ "supervisor": {
+  "state": "ok",
+  "ts": "2026-12-12 03:47:37 PST",
+  "age_s": 0,
+  "keys": "ok",
+  "note": "",
+  "bot_running": true,
+  "stop_flag": false
+ },
+ "bot_state_age_s": 23,
+ "sleeve": {
+  "start": 1000.0,
+  "wealth": 1000.0,
+  "hwm": 1000.0,
+  "kill": null
+ },
+ "mirror": [
+  {
+   "key": "DBA#1842",
+   "sym": "DBA",
+   "side": "SHORT",
+   "status": "skipped",
+   "qty": null,
+   "entry": null,
+   "stop": null,
+   "realized": null,
+   "reason": "missed entry window (opened tick 1842, engine now at 1872)"
+  },
+  {
+   "key": "UUP#1866",
+   "sym": "UUP",
+   "side": "LONG",
+   "status": "skipped",
+   "qty": null,
+   "entry": null,
+   "stop": null,
+   "realized": null,
+   "reason": "missed entry window (opened tick 1866, engine now at 1872)"
+  }
+ ],
+ "bot_started": null,
+ "last_error": null,
+ "errors_since_start": 0,
+ "cycles_since_start": 278,
+ "earlier_error_today": null,
+ "last_status": null,
+ "recent_log": [],
+ "safety": {
+  "crypto_quarter_size": {
+   "on": true,
+   "active_now": true,
+   "btc_above_50d": false
+  },
+  "btc_blocker": "off (shadow log only)",
+  "risk_rule": {
+   "on": true,
+   "base_pct": 1.0,
+   "max_pct": 2.25
+  },
+  "short_one_share_cap_pct": 2.25,
+  "shadow_layers": [
+   "2% day-loss limit",
+   "6%/10% drawdown brake",
+   "max 3 crypto positions"
+  ]
+ },
+ "account": {
+  "status": "ACTIVE",
+  "equity": 1942.99,
+  "cash": 1942.99,
+  "last_equity": 1942.99,
+  "buying_power": 1942.99,
+  "long_value": 0.0,
+  "short_value": 0.0
+ },
+ "positions": [],
+ "orders": [
+  {
+   "sym": "F",
+   "side": "sell",
+   "type": "market",
+   "qty": "1",
+   "status": "filled",
+   "filled_qty": "1",
+   "filled_price": 11.37,
+   "stop": null,
+   "submitted": "Dec 10 07:35 AM PT"
+  },
+  {
+   "sym": "F",
+   "side": "sell",
+   "type": "stop",
+   "qty": "1",
+   "status": "canceled",
+   "filled_qty": "0",
+   "filled_price": null,
+   "stop": 10.23,
+   "submitted": "Dec 10 07:35 AM PT"
+  },
+  {
+   "sym": "F",
+   "side": "sell",
+   "type": "stop",
+   "qty": "1",
+   "status": "canceled",
+   "filled_qty": "0",
+   "filled_price": null,
+   "stop": 10.23,
+   "submitted": "Dec 10 07:34 AM PT"
+  },
+  {
+   "sym": "F",
+   "side": "buy",
+   "type": "market",
+   "qty": "1",
+   "status": "filled",
+   "filled_qty": "1",
+   "filled_price": 11.37,
+   "stop": null,
+   "submitted": "Dec 10 07:33 AM PT"
+  },
+  {
+   "sym": "BIL",
+   "side": "sell",
+   "type": "market",
+   "qty": "19.2146",
+   "status": "filled",
+   "filled_qty": "19.2146",
+   "filled_price": 91.47,
+   "stop": null,
+   "submitted": "Dec 10 04:36 AM PT"
+  },
+  {
+   "sym": "BIL",
+   "side": "buy",
+   "type": "market",
+   "qty": "1.5838",
+   "status": "filled",
+   "filled_qty": "1.5838",
+   "filled_price": 91.6,
+   "stop": null,
+   "submitted": "Nov 20 12:35 PM PT"
+  },
+  {
+   "sym": "QQQ",
+   "side": "sell",
+   "type": "market",
+   "qty": "0.2055",
+   "status": "filled",
+   "filled_qty": "0.2055",
+   "filled_price": 609.2,
+   "stop": null,
+   "submitted": "Nov 20 12:35 PM PT"
+  },
+  {
+   "sym": "BIL",
+   "side": "buy",
+   "type": "market",
+   "qty": "2.0258",
+   "status": "filled",
+   "filled_qty": "2.0258",
+   "filled_price": 91.57,
+   "stop": null,
+   "submitted": "Nov 19 12:35 PM PT"
+  },
+  {
+   "sym": "XOM",
+   "side": "sell",
+   "type": "market",
+   "qty": "0.6585",
+   "status": "filled",
+   "filled_qty": "0.6585",
+   "filled_price": 158.97,
+   "stop": null,
+   "submitted": "Nov 19 12:35 PM PT"
+  },
+  {
+   "sym": "BIL",
+   "side": "buy",
+   "type": "market",
+   "qty": "15.605",
+   "status": "filled",
+   "filled_qty": "15.605",
+   "filled_price": 91.56,
+   "stop": null,
+   "submitted": "Nov 18 12:35 PM PT"
+  },
+  {
+   "sym": "SPY",
+   "side": "sell",
+   "type": "market",
+   "qty": "1.733",
+   "status": "filled",
+   "filled_qty": "1.733",
+   "filled_price": 730.32,
+   "stop": null,
+   "submitted": "Nov 18 12:35 PM PT"
+  },
+  {
+   "sym": "JPM",
+   "side": "sell",
+   "type": "market",
+   "qty": "0.4822",
+   "status": "filled",
+   "filled_qty": "0.4822",
+   "filled_price": 325.06,
+   "stop": null,
+   "submitted": "Nov 18 12:35 PM PT"
+  },
+  {
+   "sym": "NVDA",
+   "side": "buy",
+   "type": "market",
+   "qty": "1",
+   "status": "filled",
+   "filled_qty": "1",
+   "filled_price": 153.81,
+   "stop": null,
+   "submitted": "Nov 17 12:35 PM PT"
+  },
+  {
+   "sym": "SPY",
+   "side": "buy",
+   "type": "market",
+   "qty": "0.0478",
+   "status": "filled",
+   "filled_qty": "0.0478",
+   "filled_price": 738.95,
+   "stop": null,
+   "submitted": "Nov 16 12:35 PM PT"
+  },
+  {
+   "sym": "NVDA",
+   "side": "sell",
+   "type": "market",
+   "qty": "1",
+   "status": "filled",
+   "filled_qty": "1",
+   "filled_price": 161.61,
+   "stop": null,
+   "submitted": "Nov 13 12:35 PM PT"
+  }
+ ],
+ "equity_history": [
+  {
+   "day": "Nov 11",
+   "equity": 2018.19
+  },
+  {
+   "day": "Nov 12",
+   "equity": 2014.67
+  },
+  {
+   "day": "Nov 13",
+   "equity": 2009.23
+  },
+  {
+   "day": "Nov 16",
+   "equity": 1981.65
+  },
+  {
+   "day": "Nov 17",
+   "equity": 1966.22
+  },
+  {
+   "day": "Nov 18",
+   "equity": 1956.3
+  },
+  {
+   "day": "Nov 19",
+   "equity": 1952.4
+  },
+  {
+   "day": "Nov 20",
+   "equity": 1945.35
+  },
+  {
+   "day": "Nov 23",
+   "equity": 1945.54
+  },
+  {
+   "day": "Nov 24",
+   "equity": 1945.73
+  },
+  {
+   "day": "Nov 25",
+   "equity": 1946.31
+  },
+  {
+   "day": "Nov 27",
+   "equity": 1946.88
+  },
+  {
+   "day": "Nov 30",
+   "equity": 1946.88
+  },
+  {
+   "day": "Dec 01",
+   "equity": 1941.5
+  },
+  {
+   "day": "Dec 02",
+   "equity": 1941.5
+  },
+  {
+   "day": "Dec 03",
+   "equity": 1941.89
+  },
+  {
+   "day": "Dec 04",
+   "equity": 1942.46
+  },
+  {
+   "day": "Dec 07",
+   "equity": 1942.66
+  },
+  {
+   "day": "Dec 08",
+   "equity": 1942.85
+  },
+  {
+   "day": "Dec 09",
+   "equity": 1943.04
+  },
+  {
+   "day": "Dec 10",
+   "equity": 1942.99
+  },
+  {
+   "day": "Dec 11",
+   "equity": 1942.99
+  }
+ ],
+ "baseline": {
+  "equity": 1943.04,
+  "ts": "Dec 10 2026 04:10 AM PT",
+  "note": "paper account equity at SENTINEL restart (Alpaca last_equity, Dec 9 close); includes the BIL position left by the older SENTINEL Core bot"
+ },
+ "broker_ok": true,
+ "public_copy": "sanitized: account ids, order ids and keys removed"
+}
